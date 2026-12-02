@@ -63,6 +63,7 @@ window.cdnData = {
     { name: 'xlsx', version: '0.18.5', file: 'xlsx.full.min.js', zname: 'SheetJS', size: '861KB' },
     { name: 'mermaid', version: '12.3.0', file: 'mermaid.min.js', zname: 'Mermaid', size: '5408KB' },
     { name: 'flv.js', version: '1.6.2', file: 'flv.min.js', size: '141KB' },
+    { name: 'upng-js', version: '2.1.0', file: 'UPNG.min.js', size: '17KB' },
   ],
   fix: {
     sustech: {
