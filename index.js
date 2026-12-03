@@ -21,7 +21,7 @@ window.vueApp = Vue.createApp({
   data() {
     return {
       dialogShow: false,
-      isNewWin: localStorage.getItem('cdn-isNewWin') === 'true',
+      isNewWin: localStorage.getItem('cdn-isNewWin') !== 'false',
       isDarkMode: false,
       searchText: '',
       customLib: loadSavedCustomLib(),

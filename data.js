@@ -65,6 +65,8 @@ window.cdnData = {
     { name: 'flv.js', version: '1.6.2', file: 'flv.min.js', size: '141KB' },
     { name: 'upng-js', version: '2.1.0', file: 'UPNG.min.js', size: '17KB' },
     { name: 'html-to-image', version: '1.11.13', file: 'html-to-image.min.js', size: '19KB' },
+    { name: 'html2canvas', version: '1.4.1', file: 'html2canvas.min.js', size: '194KB' },
+    { name: 'html2canvas-pro', version: '2.6.6', file: 'html2canvas-pro.min.js', size: '214KB' },
   ],
   fix: {
     sustech: {
